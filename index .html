@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My First Webpage</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #f9f9f9, #e6f0ff);
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #196821;
+            color: white;
+            padding: 20px;
+            border-bottom: 5px solid #2cb254;
+        }
+        h1, h2, h3 {
+            margin: 10px 0;
+        }
+        section {
+            padding: 20px;
+            max-width: 800px;
+            
+        }
+        img {
+            border-radius: 15px;
+            margin: 15px 0;
+        }
+        button {
+            background-color: #327a27;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #2cb26d;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        table, th, td {
+            border: 1px solid #246132;
+        }
+        th, td {
+            padding: 10px;
+            text-align: center;
+        }
+        form {
+            background: #fff;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.1);
+        }
+        input[type="text"], input[type="email"], input[type="color"] {
+            margin: 5px 0 15px;
+            padding: 8px;
+            width: 95%;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        input[type="submit"] {
+            background: #0f5320;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 6px;
+        }
+        input[type="submit"]:hover {
+            background: #165b23;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Balzhan Zhaiykkizy</h1>
+        <h2>Group: MT-2402</h2>
+    </header>
+
+    <section>
+        <h3>About Me</h3>
+        <p>Hello! My name is Balzhan. I study at Astana IT University and I am passionate about technology, design, and learning new things every day.</p>
+
+        <h3>My Hobbies</h3>
+        <ol>
+            <li>Reading books</li>
+            <li>Traveling</li>
+            <li>Coding</li>
+        </ol>
+
+        <h3>Favorite App</h3>
+        <ul>
+            <li><a href="https://www.instagram.com" target="_blank">Insatgram</a></li>
+            <li><a href="https://music.apple.com" target="_blank">Apple Music</a></li>
+        </ul>
+           
+        <h3>My Photo</h3>
+        <img src="myphoto.jpg" alt="My Photo" width="250">
+        <p>Today I feel happy 😀, inspired ✨, and motivated 🚀!</p>
+
+
+        <h3>Interactive Button</h3>
+        <button>Click Me</button>
+
+        <h3>My Weekly Class Schedule</h3>
+        <table>
+            <tr>
+                <th>Subject</th>
+                <th>Day</th>
+                <th>Time</th>
+            </tr>
+            <tr>
+                <td>WEB Technologies</td>
+                <td>Monday</td>
+                <td>10:00 - 11:00</td>
+            </tr>
+            <tr>
+                <td>Russian Language</td>
+                <td>Wednesday</td>
+                <td>14:00 - 15:50</td>
+            </tr>
+            <tr>
+                <td>Foundation of Screenwriting</td>
+                <td>Friday</td>
+                <td>09:00  - 10:00</td>
+            </tr>
+        </table>
+
+<h3>Contact Me</h3>
+<form>
+    <label>Name: <input type="text" name="name"></label><br>
+    <label>Email: <input type="email" name="email"></label><br>
+    <label>Favorite Color: <input type="color" name="color"></label><br>
+    <input type="submit" value="Submit">
+</form>
+
+    </section>
+</body>
+</html>
